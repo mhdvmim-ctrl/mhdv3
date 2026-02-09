@@ -1,0 +1,37 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+div > p {
+    color: red;
+    font-size :33px
+    ;
+}
+
+h1 + p {
+    color: aqua;
+}
+
+h1 ~ p {
+    color: blue;
+}
+
+
+
+
+
+/* importand */
+
+.div {
+    width: 300px !important;
+    height: 300px;
+    margin: 300px auto;
+    background-color: black !important;
+
+}
+
+.div {
+    background-color: brown;
+    width: 500px;
+}

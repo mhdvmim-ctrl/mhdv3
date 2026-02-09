@@ -1,0 +1,292 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    width: 1, 440px;
+    height: 5, 953px;
+    
+
+}
+
+.bosh-1 {
+ 
+    width: 1, 440px;
+    height: 80px;
+    display: flex;
+    align-items: center;
+
+}
+
+.asosiy-logo h1 {
+
+    padding-top: 20px;
+    padding-left: 32px;
+    display: flex;
+}
+
+.mhdv {
+
+    width: 0px;
+    margin-top: -56px;
+    margin-left: 30px;
+}
+
+.asosiy-bolim {
+    width: 560px;
+    height: 414px;
+    margin: 129px;
+}
+
+.asosiy-2 p {
+    color: black;
+    display: flex;
+    gap: 10px;
+}
+
+.asosiy-2 {
+    width: 613px;
+    height: 24px;
+    margin-top: 28px;
+    margin-left: 439px;
+
+    display: flex;
+    gap: 30px;
+}
+
+.login a button {
+    width: 80px;
+    height: 32px;
+    margin-top: 24px;
+    margin-left: 300px;
+    border-radius: 24px;
+    background-color: #12100C;
+    color: white;
+}
+
+.asosiy-menu {
+    display: flex;
+    justify-content: space-between;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.asosiy-menu-1 {
+    width: 500px;
+
+}
+
+
+.asosiy-menu-2 {
+    float: right;
+
+}
+
+.asosiy-menu-1 h1 {
+    padding-top: 200px;
+    margin-left: 50px;
+    font-size: 60px;
+}
+
+.asosiy-menu-1 p {
+    font-size: 20px;
+    padding-top: 30px;
+    padding-left: 50px
+}
+
+.asosiy-menu-3 {
+    width: 560px;
+    height: 96px;
+    margin-top: 500px;
+
+    margin-left: -700px;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.asosiy-menu-3 a button {
+    width: 160px;
+    height: 48px;
+    margin-top: 4%;
+    margin-left: 130px;
+    border-radius: 20px;
+    border: 0px;
+    background-color: #ffae33;
+    font-weight: 800;
+}
+
+.asosiy-menu-3 .asosiy-menu-img img {
+    margin-top: 220px;
+    gap: 50px;
+    margin-left: -470px;
+}
+
+.ikkinchi-menu {
+    width: 1, 083px;
+    height: 252px;
+    margin-top: 113px;
+}
+
+.think {
+    width: 600px;
+    height: 100px;
+
+
+
+}
+
+.think .ong {
+
+    height: 250px;
+    margin-left: 80px;
+
+}
+
+.think .ong-tugma a button {
+    width: 172px;
+    height: 42px;
+    margin-top: 40px;
+    margin-left: 80px;
+    border-radius: 20px;
+    border: 0px;
+    font-weight: 700;
+    font-size: 15px;
+}
+
+.think .chap img {
+    width: 500px;
+    height: 500px;
+
+    margin-left: 900px;
+}
+
+.think .chap {
+    margin-left: 600px;
+    margin-top: -400px;
+    margin-left: 400PX;
+
+}
+
+.remote {
+    margin-top: 600px;
+    font-family: sans-serif;
+    font-size: 40px;
+    font-weight: 800;
+}
+
+.katta-rasm {
+    width: 1, 269px;
+    height: 821px;
+    margin-top: 200px;
+}
+
+.rasm-tagidagi-xat {
+    margin-top: 40px;
+}
+
+.tugma button {
+    width: 200px;
+    height: 50px;
+    gap: 100px;
+    margin-top: 100px;
+    border: 1px solid blacka;
+    border-radius: 10px;
+
+}
+
+.tugma {
+
+    gap: 50px
+}
+
+.used {
+    margin-top: 100px;
+    font-size: 30px;
+}
+
+.coment {
+    gap: 50px;
+    margin-top: 100px;
+    margin-left: 200px;
+    align-items: center;
+}
+
+
+.pastki-qism {
+    width: 1, 310px;
+    height: 770px;
+    display: flex;
+    gap: 120px;
+    margin-top: 100px;
+
+}
+
+.pastki-qism .chap-tomon {
+    width: 642px;
+    height: 620px;
+  
+    margin-left: 50px;
+}
+
+.pastki-qism .ong-tomon {
+    width: 642px;
+    height: 620px;
+  
+}
+.pastki-qism .chap-tomon .pastki-tugma button img {
+    width: 262px;
+    display: block;
+    
+}
+.pastki-qism .chap-tomon .pastki-tugma button {
+    border: 0px;
+}
+.KOP-TUGMA button {
+    width: 530px;
+    height: 56px;
+    border-radius: 10px;
+    
+}
+.KOP-TUGMA button img {
+    float: left;
+    padding: 10px;
+   
+}
+
+.KOP-TUGMA button input {
+    color: white;
+}
+
+
+
+.oxirgi-qism {
+    display: flex;
+    gap: 200px;
+    margin-left: 200px;
+     background-color: #F9F9F9;
+  
+}
+.oxirgi-qism p {
+    color: #12100CB2;
+    float: left;
+     background-color: #F9F9F9;
+}
+
+.tag-taraf {
+    width: 100px;
+    height: 100px;
+     background-color: #F9F9F9;
+    
+}
+footer {
+    width: 100%;
+    height: 500px;
+    background-color: black;
+    margin-top: -100px;
+     background-color: #F9F9F9;
+}
+.birinchi , .ikkinchi , .uchunchi , .tortinchi {
+    background-color: #F9F9F9;
+}
+.oxirgi-qism h1 {
+     background-color: #F9F9F9; 
+}
